@@ -10,6 +10,7 @@ permalink: /publications/
 
 (\* graduate student advisees, \*\* undergraduate student advisees, \*\*\* post-doctoral fellow advised)
 
+- [J49] Kang, S., Lee, M., **Choi, B.**, and Hwang, S. (2026) “From Perception Diagnosis to Streetscape Design Interventions: A Generative AI Pipeline for Translating Counterfactual Explanations with Closed-Loop and Human Evaluation”, Sustainable Cities and Society (in review)
 - [J48] Kwon, Y., Jeon, Y., Hwang, S., Kim, S., and **Choi, B.** (2026) “Acceptance of generative AI in architectural design practice: Facilitating beliefs, literacy, hallucination concern, and the moderating role of experience”, Technology in Society (in review, Corresponding author)
 - [J47] **Choi, B.** (2026) “Object, activity, and installation-cycle annotations for on-site modular construction video”, Scientific Data (in review)
 - [J46] Kwon, Y., and **Choi, B.** (2026) “The Psychological Mechanism of Field Engineers' Organizational Citizenship Behavior in Construction Projects: The Role of Project Identification”, Journal of Construction Engineering and Management (in review, Corresponding author)
