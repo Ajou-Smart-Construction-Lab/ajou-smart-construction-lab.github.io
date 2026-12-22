@@ -13,7 +13,7 @@ permalink: /publications/
 - [J50] Hong, S., **Choi, B.**, Kim, D., and Kim, H. (2026) “O²-NBV: Embodied active perception with occlusion- and overlap-aware next-best-view selection for robotic verification of individual jack supports”, Advanced Engineering Informatics (in review)
 - [J49] Kang, S., Lee, M., **Choi, B.**, and Hwang, S. (2026) “From Perception Diagnosis to Streetscape Design Interventions: A Generative AI Pipeline for Translating Counterfactual Explanations with Closed-Loop and Human Evaluation”, Sustainable Cities and Society (in review)
 - [J48] Kwon, Y., Jeon, Y., Hwang, S., Kim, S., and **Choi, B.** (2026) “Acceptance of generative AI in architectural design practice: Facilitating beliefs, literacy, hallucination concern, and the moderating role of experience”, International Journal of Human-Computer Interaction (in review, Corresponding author)
-- [J47] **Choi, B.** (2026) “Object, activity, and installation-cycle annotations for on-site modular construction video”, Scientific Data (in review)
+- [J47] **Choi, B.** (2026) “Object, activity, and installation-cycle annotations for on-site modular construction video”, Scientific Data (in review, Corresponding author)
 - [J46] Kwon, Y., and **Choi, B.** (2026) “The Psychological Mechanism of Field Engineers' Organizational Citizenship Behavior in Construction Projects: The Role of Project Identification”, Journal of Construction Engineering and Management (in review, Corresponding author)
 - [J45] Umair, M., Luo, Y., **Choi, B.**, Seo, J., and Kim, M. (2026) “Construction Workers’ Risk Perception: A Review of Influencing Factors, Measurement Approaches, and Intervention Strategies”, Journal of Management in Engineering (in review)
 - [J44] \*Ban, J., Kim, H., Kim, D., Jeon, J., and **Choi, B.** (2026) “Site-Customized Synthetic Virtual Reality Data for Action Segmentation in Modular Installation Monitoring”, Developments in the Built Environment (in review, Corresponding author)
@@ -66,7 +66,7 @@ permalink: /publications/
 - [D07] 김유리, 김성덕, 김현수, 안승준, **최병주**, 황성주, 함영집 (2026) "FMS 기반 손상·결함정보 연계를 위한 유지관리 BIM 성과품 납품체계 프레임워크: 유지관리 기록단위와 시범 IFC 모델 기반 적용 가능성 검토를 중심으로", 한국건설관리학회 논문집, 27(6), 59-72
 - [D06] 최화정, 조봉호, **최병주** (2026) "모듈러 공동주택 POE 사례 비교를 통한 거주자 만족도 영향요인 분석: 모듈러 공동주택 발전 단계의 5개 대표 사례를 중심으로", 한국건설관리학회 논문집, 27(4), 53-61 **(2026 한국건설관리학회 장원석 특별상 수상)**
 - [D05] 김현수, 황성주, 김성덕, **최병주** (2025) "AHP 기반 건설안전관리 수준평가 항목에 따른 사고위험요인 중요도 분석: 주체별 안전관리 전략 수립", 한국건설안전학회 논문집, 8(1), 1-6
-- [D04] **최병주** (2023) "건설 작업자 프로젝트 동일시와 그룹 규범이 안전행동에 미치는 영향에 대한 행위자 기반 모형", 한국 건설자동화 로보틱스학회 논문집, 3(2), 1-8
+- [D04] **최병주** (2023) "건설 작업자 프로젝트 동일시와 그룹 규범이 안전행동에 미치는 영향에 대한 행위자 기반 모형", 한국 건설자동화 로보틱스학회 논문집, 3(2), 1-8 (Corresponding author)
 - [D03] 오지현, 김혜기, **최병주**, 김선숙 (2022) "월별 에너지 사용량 패턴 분석을 통한 업무시설 에너지 절감 방안 도출", 대한건축학회논문집 38(5), 138~146
 - [D02] 김태완, 박성훈, **최병주**, 강영철, 박경모, 정운성, 구충완 (2022) "4차산업혁명 건설기술에 대한 학생, 교수, 실무종사자인식 차이 조사 " 한국건설관리학회 논문집 23(3), 095~103
 - [D01] **최병주**, 이현수, 박문서, 김현수, 황성주 (2013) " 4D BIM 기반의 건설프로젝트 작업공간 계획 프로세스." 한국건설관리학회 논문집, 14(5), 175- 187
