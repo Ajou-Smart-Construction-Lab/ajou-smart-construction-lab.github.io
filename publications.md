@@ -10,6 +10,7 @@ permalink: /publications/
 
 (\* graduate student advisees, \*\* undergraduate student advisees, \*\*\* post-doctoral fellow advised)
 
+- [J51] Kim, H., Ham, Y., and **Choi, B.** (2026) “Construction noise management technologies: A systematic review using a six-stage analytical framework”, Automation in Construction (in review, Corresponding author)
 - [J50] Hong, S., **Choi, B.**, Kim, D., and Kim, H. (2026) “O²-NBV: Embodied active perception with occlusion- and overlap-aware next-best-view selection for robotic verification of individual jack supports”, Advanced Engineering Informatics (in review)
 - [J49] Kang, S., Lee, M., **Choi, B.**, and Hwang, S. (2026) “From Perception Diagnosis to Streetscape Design Interventions: A Generative AI Pipeline for Translating Counterfactual Explanations with Closed-Loop and Human Evaluation”, Sustainable Cities and Society (in review)
 - [J48] Kwon, Y., Jeon, Y., Hwang, S., Kim, S., and **Choi, B.** (2026) “Acceptance of generative AI in architectural design practice: Facilitating beliefs, literacy, hallucination concern, and the moderating role of experience”, International Journal of Human-Computer Interaction (in review, Corresponding author)
